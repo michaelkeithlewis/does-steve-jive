@@ -1,0 +1,5 @@
+node_modules/
+.hig-cache/
+steve-jive-*/
+*.png
+__pycache__/

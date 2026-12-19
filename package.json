@@ -1,0 +1,14 @@
+{
+  "name": "does-steve-jive",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Audit websites and apps against Apple's Human Interface Guidelines.",
+  "license": "MIT",
+  "scripts": {
+    "audit": "node scripts/audit_web.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.62.1"
+  }
+}
